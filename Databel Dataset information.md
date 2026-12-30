@@ -8,7 +8,7 @@
 
 **Demographics information**
 
-![Demographics information (images/Demographics.png)
+![Demographics information](images/Demographics.png)
 
 **Contract information**
 
