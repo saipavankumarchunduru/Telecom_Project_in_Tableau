@@ -12,11 +12,11 @@
 
 **Contract information**
 
-![Contract Details](images/Contractinformation.png)
+![Contract Details](images/Contractinformation.PNG)
 
 **Subscription Plan Details**
 
-![Subscription of customers](images/subscriptiondetails.png
+![Subscription of customers](images/subscriptiondetails.png)
 
 **Charges Details**
 
