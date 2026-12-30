@@ -14,7 +14,7 @@ Before creating churn label column into numeric
 
 After converting into numeric column
 
-![Customer label Conversion](images/ChurnLabel_before_conversion.PNG)
+![Customer label Conversion](images/CustomerChurnConversion.PNG)
 
 ## 3.Creating Number of Churned customers
 
