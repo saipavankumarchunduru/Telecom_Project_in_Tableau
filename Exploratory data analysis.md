@@ -4,7 +4,7 @@
 
 Number of customers and number unique customers within Dataset 
 
-![distinction between Customers](images/customers distinction.PNG)
+![distinction between Customers](images/customersdistinction.PNG)
 
 ## 2.Creating customer churned column
 
@@ -28,7 +28,7 @@ Number of Churned Customers
 
 ## 5.Reasons behind Customer Churn
 
-![ReasonbehindCustomerChurn](images/reasons behind customer churn.PNG)
+![ReasonbehindCustomerChurn](images/reasonsbehindcustomerchurn.PNG)
 
 ## 6.Finding each category wise reasons for customer churn
 
