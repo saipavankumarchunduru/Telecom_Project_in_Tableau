@@ -60,33 +60,33 @@ Churn Rate for people in the groups is drastically low compared to churn rate fo
 
 ## 10.A parameter is used for dynamically selecting multiple visuals on the group interaction with churnrate for Avg monthly charges,Number of customers,Number of churned customers,customer service calls.
 
-![dynamic filter](images/created a dynamic parameter showing each visual.PNG)
+![dynamic filter](images/dynamicparameter.PNG)
 
-### Dynamic parameter filter for average monthly charges compared with churn rate for various group size.
+## Dynamic parameter filter for average monthly charges compared with churn rate for various group size.
 
-![dynamic filter for Avg Monthly charges](images/Avg Monthly charges compared to number of customers and churnrate.PNG)
+![dynamic filter for Avg Monthly charges](images/AvgMonthlychargeshurnrate.PNG)
 
 ### Dynamic parameter filter for number of customers compared with churn rate for various group size.
 
-![dynamic filter for number of customers] (images/Number of customers compared to churnrate in group.PNG)
+![dynamic filter for number of customers](images/Numberofcustomersgroup.PNG)
 
 ### Dynamic parameter filter for number of churned customers compared with churn rate for various group size.
 
-![dynamic filter for number of churned customers](images/Number of churned customers against the groups.PNG)
+![dynamic filter for number of churned customers](images/Numberofchurnedgroups.PNG)
 
 ### Dynamic parameter filter for customer service calls compared with churn rate for various group size.
 
-![dynamic filter for customer service calls](images/customers service calls vs churn rate of groups .PNG)
+![dynamic filter for customer service calls](images/customerservicecall.PNG)
 
 ## 11.Unlimited Plan influence over churn rate categorizing with the calculated field Grouped monthly GB data plan.
 
-![Grouped monthly dataplan churnrate](images/Customers with unlimited plan Churn Rate.PNG)
+![Grouped monthly dataplan churnrate](images/CustomerswithunlimitedplanChurnRate.PNG)
 
 Unlimited Plan customers with monthly usage of 5GB or less tend to churn out more than all of others this means though they subscribed for unlimited plan using 5GB or less data may be the charge is on high for unlimited plan and their consumption is low so they tend to churn out
 
 ## 12.Customers with international plan and active subscription analysis with churn rate.
 
-![international customers plan(images/churnrateintlplanintnlactive.PNG)
+![international customers plan](images/churnrateintlplanintnlactive.PNG)
 
 Customers with international calling and not having active subscrpition tend to churn out more 
 
