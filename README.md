@@ -116,4 +116,4 @@ The customers with 18.82 account length having churn rate of 54.40% and having m
 
 ## 18.Story creation with all four dashboards built.
 
-![story creation with all dashboards built](images/story creation.PNG)
+![story creation with all dashboards built](images/storycreation.PNG)
